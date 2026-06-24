@@ -1,0 +1,12 @@
+# never commit tokens or anyone's settings blobs
+*token*
+*.token
+dest_settings_backup.json
+*_settings_backup.json
+*settings_proto*.json
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
